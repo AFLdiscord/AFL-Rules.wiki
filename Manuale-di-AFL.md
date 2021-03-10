@@ -1,4 +1,3 @@
-# Manuale di AFL
 Questa wiki contiene tutto quello che c'è da sapere per una buona permanenza all'interno del server.
 ## Regole di base
 Le regole principali del server sono le seguenti:
