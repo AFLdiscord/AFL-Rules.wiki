@@ -1,0 +1,17 @@
+Qui verranno dettagliati i ruoli presenti nel server.
+***
+
+### 🟦 AFL
+Ruolo conferito a chiunque venga ammesso nel server.
+### 🟨 dev
+Ruolo conferito a chi lavora sul bot del server.
+### 🟩 Attivo
+Ruolo conferito automaticamente a chi partecipa attivamente nei canali di discussione del server.
+### 🟩 AFL Moderatore
+Ruolo conferito a chi si occupa della moderazione del server.
+### 🟩 AFL M
+Ruolo di amministrazione del server.
+### 🟧 Sotto sorveglianza
+Ruolo conferito automaticanente a chi viene warnato 3 volte nell'arco di una settimana.
+### 🟥 Bot
+Ruolo riservato ai bot.
