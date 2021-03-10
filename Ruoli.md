@@ -7,7 +7,7 @@ Ruolo conferito a chiunque venga ammesso nel server.
 Ruolo conferito a chi lavora sul bot del server.
 ### 🟩 [Attivo](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Attivo)
 Ruolo conferito automaticamente a chi partecipa attivamente nei canali di discussione del server.
-### 🟩 AFL Moderatore
+### 🟩 [AFL Moderatore](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9AFL-Moderatore)
 Ruolo conferito a chi si occupa della moderazione del server.
 ### 🟩 AFL M
 Ruolo di amministrazione del server.
