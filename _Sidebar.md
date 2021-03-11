@@ -1,7 +1,5 @@
 INDICE
-- Home / regole essenziali
-- Generale:
-    - [Dibattiti](https://github.com/AFLdiscord/AFL-Rules/wiki/Dibattiti)
+- [Home / regole essenziali](https://github.com/AFLdiscord/AFL-Rules/wiki)
 - [Ruoli](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruoli)
     - [Ruolo 🟩**Attivo**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Attivo)
     - [Ruolo 🟩**AFL Moderatore**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9AFL-Moderatore)
@@ -9,3 +7,6 @@ INDICE
     - [Gestione infrazioni](https://github.com/AFLdiscord/AFL-Rules/wiki/Gestione-infrazioni)
     - [Canale **#proposte**](https://github.com/AFLdiscord/AFL-Rules/wiki/Proposte)
     - [Canale **#politica-interna**](https://github.com/AFLdiscord/AFL-Rules/wiki/Politica-interna)
+- Altro:
+    - [Dibattiti](https://github.com/AFLdiscord/AFL-Rules/wiki/Dibattiti)
+    - [Progetti del forum](https://github.com/AFLdiscord/AFL-Rules/wiki/Progetti-del-forum)
