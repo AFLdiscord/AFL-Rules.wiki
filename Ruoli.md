@@ -3,7 +3,7 @@ Qui verranno dettagliati i ruoli presenti nel server.
 
 ### 🟦 AFL
 Ruolo conferito a chiunque venga ammesso nel server.
-### 🟨 dev
+### 🟨 [dev](https://github.com/AFLdiscord/AFL-Rules/wiki/Progetti-del-forum)
 Ruolo conferito a chi lavora sul bot del server.
 ### 🟩 [Attivo](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Attivo)
 Ruolo conferito automaticamente a chi partecipa attivamente nei canali di discussione del server.
@@ -11,7 +11,7 @@ Ruolo conferito automaticamente a chi partecipa attivamente nei canali di discus
 Ruolo conferito a chi si occupa della moderazione del server.
 ### 🟩 AFL M
 Ruolo di amministrazione del server.
-### 🟧 Sotto sorveglianza
+### 🟧 [Sotto sorveglianza](https://github.com/AFLdiscord/AFL-Rules/wiki/Gestione-infrazioni)
 Ruolo conferito automaticanente a chi viene warnato 3 volte nell'arco di una settimana.
 ### 🟥 Bot
 Ruolo riservato ai bot.
