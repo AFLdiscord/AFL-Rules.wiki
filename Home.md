@@ -1,6 +1,12 @@
-Questa wiki contiene tutto quello che c'è da sapere per una buona permanenza all'interno del server.
-## Regole di base
+# Introduzione
+Benvenuto/a su AFL, un server dedicato a discussioni e dibattiti di ogni genere, al commento di news e ad attività di gruppo (quali giornate di condivisione, cineforum, sessioni di gioco ecc.).
 
+Il server è di sua natura poco gerarchico: viene riconosciuta la partecipazione attiva (vedi [Ruolo 🟩**Attivo**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Attivo)) ed è presente uno staff di moderazione per mantenere tutto in ordine, ma non vi sono ruoli che facciano la differenza in una discussione, quindi non preoccuparti di esprimere la tua opinione [liberamente](https://github.com/AFLdiscord/AFL-Rules/wiki/Dibattiti).
+
+Inoltre, per evitare di fare troppa confusione, abbiamo limitato la possibilità di cambiare nickname nel server: attualmente, è possibile modificarlo una volta sola ogni 30 giorni, a partire dall'ultima modifica (o dall'ingresso nel server), usando il comando `<setnick`.
+
+Buona permanenza👍
+## Regole di base
 Le regole principali del server sono le seguenti:
 1. Rimani nel topic del canale in cui stai mandando il messaggio;
 2. Non mandare nulla che non rispetti la privacy di un altro AFL;
