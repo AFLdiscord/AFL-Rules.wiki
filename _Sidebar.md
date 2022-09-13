@@ -1,7 +1,7 @@
 INDICE
 - [Home / regole essenziali](https://github.com/AFLdiscord/AFL-Rules/wiki)
 - [Ruoli](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruoli)
-    - [Ruolo 🟩**Attivo**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Attivo)
+    - [Ruolo 🟩**Oratore**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Oratore)
     - [Ruolo 🟩**AFL Moderatore**](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9AFL-Moderatore)
 - Moderazione:
     - [Gestione infrazioni](https://github.com/AFLdiscord/AFL-Rules/wiki/Gestione-infrazioni)
