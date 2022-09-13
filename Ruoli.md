@@ -5,7 +5,7 @@ Qui verranno dettagliati i ruoli presenti nel server.
 Ruolo conferito a chiunque venga ammesso nel server.
 ### 🟨 [dev](https://github.com/AFLdiscord/AFL-Rules/wiki/Progetti-del-forum)
 Ruolo conferito a chi lavora sul bot del server.
-### 🟪 [Cazzaro]()
+### 🟪 [Cazzaro](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%AACazzaro)
 Ruolo conferito automaticamente a chi partecipa attivamente nei canali extra.
 ### 🟩 [Oratore](https://github.com/AFLdiscord/AFL-Rules/wiki/Ruolo-%F0%9F%9F%A9Oratore)
 Ruolo conferito automaticamente a chi partecipa attivamente nei canali di discussione del server.
